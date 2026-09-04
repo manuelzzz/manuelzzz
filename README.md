@@ -1,5 +1,5 @@
 ## Hi, I'm Manel 👋
-> GMT-3 (🇧🇷), curious, eternal learner, aspiring globetrotter 🌎
+> UTC-3 (🇧🇷), curious, eternal learner, aspiring globetrotter 🌎
 
 - 📱 Building cross-platform mobile experiences
 - ⚙️ Interested in scalable architectures and system design
